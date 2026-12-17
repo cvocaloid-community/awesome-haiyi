@@ -48,3 +48,5 @@
 {"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"HaiyingGao/haiyinggao.github.io","id":83499492,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"JI-Haiying/JI-Haiying.github.io","id":1243637538,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-17T12:47:29Z","action":"catalog-scan","scanned":300,"queued":0,"excluded":48,"updated":0,"water":"2026-12-17"}
+{"at":"2026-12-17T16:36:34Z","action":"radar-scan","scanned":38,"queued":1,"excluded":0,"skipped":37,"watermark":"2026-12-17"}
+{"at":"2026-12-17T16:36:37Z","action":"issue-open","repo":"cvocaloid-community/awesome-luotianyi","number":2}
