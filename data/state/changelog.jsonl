@@ -1,1 +1,50 @@
 {"at":"2026-12-17T09:59:56Z","action":"radar-scan","scanned":0,"queued":0,"excluded":0,"skipped":0,"watermark":"2026-12-17"}
+{"at":"2026-12-17T12:47:20Z","action":"exclude","repo":"CS-BAOYAN/CSSummerCamp2023","id":597375353,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:47:21Z","action":"exclude","repo":"ledccn/IYUUPlus","id":331693290,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:47:24Z","action":"exclude","repo":"hantang/latex-templates","id":163591377,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T12:47:25Z","action":"exclude","repo":"CS-BAOYAN/CSSummerCamp2024","id":704071777,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:47:25Z","action":"exclude","repo":"huqi-pr/trending-in-one","id":316803969,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"luoyily/MoeTTS","id":520807374,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"CS-BAOYAN/CSYuTuiMian2024","id":816099416,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyi2024/haiyi","id":900311251,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyimy/haiyi","id":36488726,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"hargup/WIGI-website","id":36621067,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiying123/haiying123","id":311238206,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyi12/haiyi12","id":889361487,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"HaiyiZhang/HaiyiZhang","id":435600660,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyi540751/haiyi540751","id":363813283,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"zff91/haiyian91","id":97185415,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiying76/haiying76","id":216951651,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"ZainAI18/Haiyin1","id":1461121624,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"HaiyingYv/HaiyingYv","id":434071795,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"Atomahc/haiyi0323.github.io","id":263466441,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"Haiying2025/Haiying2025","id":953826599,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyi-new/haiyi-new","id":468601140,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"465432132/haiyingy","id":261101566,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyi/1","id":150251862,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"wogege/haiyin","id":245655679,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyinzhuzhu/haiyinzhuzhu","id":394144686,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyinlixi/haiyinlixi","id":483460020,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"EdsinWin/haiyihds","id":601483766,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyingge/haiyingge","id":226015206,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"leedan/haiyin","id":162270640,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyinci/haiyinnci","id":160824305,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyinliericsson/haiyinliericsson","id":742231217,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"Haiyiyan/Haiyiyan","id":727241406,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"yingzi0511/Zhang-haiying","id":354795800,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"yinghai253-stack/Haiying","id":1278356726,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyi661/haiyigit","id":237722983,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"whfbro/haiyigou","id":665040313,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"SmallWill/WeiHaiying","id":66138430,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"zaiying/haiying","id":116210220,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyiwei/haiyiwie","id":76519105,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyingwu/haiyingwu","id":515626468,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"hepassion/haiYin","id":141954374,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyingman/haiyings-website","id":190130431,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"fangchao1995/haiying_mysql","id":109463033,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"haiyi/123","id":112081404,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"frank2006050/HaiYin","id":217954409,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"dawnsqrl/synthv-abstract","id":474243407,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"HaiyingGao/haiyinggao.github.io","id":83499492,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"exclude","repo":"JI-Haiying/JI-Haiying.github.io","id":1243637538,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:47:29Z","action":"catalog-scan","scanned":300,"queued":0,"excluded":48,"updated":0,"water":"2026-12-17"}
