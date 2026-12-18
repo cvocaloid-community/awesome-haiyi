@@ -60,3 +60,18 @@
 {"at":"2026-12-18T04:57:32Z","action":"exclude","repo":"GuoCoder/awesome-html-games","id":1458229715,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-18T04:57:42Z","action":"catalog-scan","scanned":209,"queued":0,"excluded":1,"updated":0,"water":"2026-12-18"}
 {"at":"2026-12-18T06:36:29Z","action":"radar-scan","scanned":7,"queued":0,"excluded":0,"skipped":7,"watermark":"2026-12-18"}
+{"at":"2026-12-18T12:26:26Z","action":"exclude","repo":"jinliqiuzhi/2027-Data-Campus","id":1499288082,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-18T12:26:26Z","action":"exclude","repo":"jinliqiuzhi/2027-HR-Campus","id":1501965996,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-18T12:26:27Z","action":"exclude","repo":"jinliqiuzhi/2027-Operations-Campus","id":1499285922,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-18T12:26:27Z","action":"exclude","repo":"jinliqiuzhi/2027-Manufacturing-Ops-Campus","id":1501966915,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-18T12:26:27Z","action":"exclude","repo":"jinliqiuzhi/2027-Sales-Campus","id":1499287577,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-18T12:26:30Z","action":"exclude","repo":"jinliqiuzhi/2027-Jobs","id":1499254571,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-18T12:26:30Z","action":"exclude","repo":"jinliqiuzhi/2027-Product-Manager-Campus","id":1499284970,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-18T12:26:31Z","action":"exclude","repo":"jinliqiuzhi/2027-Supply-Chain-Campus","id":1501967342,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-18T12:26:34Z","action":"exclude","repo":"jinliqiuzhi/2027-Marketing-Campus","id":1499286487,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-18T12:26:35Z","action":"exclude","repo":"jinliqiuzhi/2027-Software-Engineer-Campus","id":1499284463,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-18T12:26:36Z","action":"exclude","repo":"jinliqiuzhi/2027-DevOps-Internship","id":1499316979,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-18T12:26:37Z","action":"exclude","repo":"jinliqiuzhi/2027-HR-Internship","id":1501966080,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-18T12:26:38Z","action":"exclude","repo":"jinliqiuzhi/2027-Marketing-Internship","id":1499286773,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-18T12:26:39Z","action":"exclude","repo":"jinliqiuzhi/2027-Chemical-Campus","id":1501967014,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-18T12:26:39Z","action":"catalog-scan","scanned":207,"queued":0,"excluded":14,"updated":0,"water":"2026-12-18"}

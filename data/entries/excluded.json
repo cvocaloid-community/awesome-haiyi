@@ -236,6 +236,90 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1501967014,
+      "full_name": "jinliqiuzhi/2027-Chemical-Campus",
+      "reason": "empty repository",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 1499288082,
+      "full_name": "jinliqiuzhi/2027-Data-Campus",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 1499316979,
+      "full_name": "jinliqiuzhi/2027-DevOps-Internship",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 1501965996,
+      "full_name": "jinliqiuzhi/2027-HR-Campus",
+      "reason": "empty repository",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 1501966080,
+      "full_name": "jinliqiuzhi/2027-HR-Internship",
+      "reason": "empty repository",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 1499254571,
+      "full_name": "jinliqiuzhi/2027-Jobs",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 1501966915,
+      "full_name": "jinliqiuzhi/2027-Manufacturing-Ops-Campus",
+      "reason": "empty repository",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 1499286487,
+      "full_name": "jinliqiuzhi/2027-Marketing-Campus",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 1499286773,
+      "full_name": "jinliqiuzhi/2027-Marketing-Internship",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 1499285922,
+      "full_name": "jinliqiuzhi/2027-Operations-Campus",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 1499284970,
+      "full_name": "jinliqiuzhi/2027-Product-Manager-Campus",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 1499287577,
+      "full_name": "jinliqiuzhi/2027-Sales-Campus",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 1499284463,
+      "full_name": "jinliqiuzhi/2027-Software-Engineer-Campus",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
+    },
+    {
+      "id": 1501967342,
+      "full_name": "jinliqiuzhi/2027-Supply-Chain-Campus",
+      "reason": "empty repository",
+      "at": "2026-12-18"
+    },
+    {
       "id": 331693290,
       "full_name": "ledccn/IYUUPlus",
       "reason": "archived",
