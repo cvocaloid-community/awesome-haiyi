@@ -79,3 +79,4 @@
 {"at":"2026-12-18T18:56:08Z","action":"radar-scan","scanned":18,"queued":0,"excluded":0,"skipped":18,"watermark":"2026-12-18"}
 {"at":"2026-12-18T21:49:45Z","action":"exclude","repo":"jinliqiuzhi/2027-Quality-Safety-Campus","id":1501966717,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-18T21:49:59Z","action":"catalog-scan","scanned":209,"queued":0,"excluded":1,"updated":0,"water":"2026-12-18"}
+{"at":"2026-12-18T22:48:48Z","action":"radar-scan","scanned":19,"queued":0,"excluded":0,"skipped":18,"watermark":"2026-12-18"}
