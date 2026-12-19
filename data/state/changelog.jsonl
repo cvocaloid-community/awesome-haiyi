@@ -89,3 +89,6 @@
 {"at":"2026-12-19T11:49:31Z","action":"exclude","repo":"jinliqiuzhi/2027-Electrical-Campus","id":1499320111,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-19T11:49:31Z","action":"catalog-scan","scanned":206,"queued":0,"excluded":2,"updated":0,"water":"2026-12-19"}
 {"at":"2026-12-19T14:11:53Z","action":"radar-scan","scanned":33,"queued":0,"excluded":0,"skipped":32,"watermark":"2026-12-19"}
+{"at":"2026-12-19T16:53:36Z","action":"exclude","repo":"losebird/dsh-plugin-market","id":1335183530,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-19T16:53:36Z","action":"exclude","repo":"fanslinz-hue/fanslinz-hue","id":1503450026,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-19T16:53:36Z","action":"catalog-scan","scanned":206,"queued":0,"excluded":2,"updated":0,"water":"2026-12-19"}

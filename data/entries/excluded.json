@@ -50,6 +50,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1503450026,
+      "full_name": "fanslinz-hue/fanslinz-hue",
+      "reason": "empty repository",
+      "at": "2026-12-19"
+    },
+    {
       "id": 217954409,
       "full_name": "frank2006050/HaiYin",
       "reason": "empty repository",
@@ -366,6 +372,12 @@
       "full_name": "llf007/public-apis-cn",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1335183530,
+      "full_name": "losebird/dsh-plugin-market",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-19"
     },
     {
       "id": 520807374,
