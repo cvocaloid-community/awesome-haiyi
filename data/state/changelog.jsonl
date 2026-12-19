@@ -93,3 +93,5 @@
 {"at":"2026-12-19T16:53:36Z","action":"exclude","repo":"fanslinz-hue/fanslinz-hue","id":1503450026,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-19T16:53:36Z","action":"catalog-scan","scanned":206,"queued":0,"excluded":2,"updated":0,"water":"2026-12-19"}
 {"at":"2026-12-19T18:27:20Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-19"}
+{"at":"2026-12-19T21:07:46Z","action":"exclude","repo":"zhuchaoyi86-netizen/zhuchaoyi86-netizen","id":1503653417,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-19T21:07:53Z","action":"catalog-scan","scanned":207,"queued":0,"excluded":1,"updated":0,"water":"2026-12-19"}
