@@ -111,3 +111,7 @@
 {"at":"2026-12-21T05:08:22Z","action":"exclude","repo":"mikankun0414/DamSight","id":1497503612,"reason":"archived","actor":"automation"}
 {"at":"2026-12-21T05:08:22Z","action":"catalog-scan","scanned":209,"queued":0,"excluded":2,"updated":0,"water":"2026-12-21"}
 {"at":"2026-12-21T08:55:36Z","action":"radar-scan","scanned":6,"queued":0,"excluded":0,"skipped":6,"watermark":"2026-12-21"}
+{"at":"2026-12-21T14:51:56Z","action":"exclude","repo":"mliu98/awesome-human-distillation","id":1199916658,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-21T14:51:59Z","action":"exclude","repo":"xianyu110/awesome-gpt-6-astra","id":1358704800,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-21T14:52:03Z","action":"exclude","repo":"zhaosenlin12-creator/lexiang-island","id":1505716239,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-21T14:52:10Z","action":"catalog-scan","scanned":208,"queued":0,"excluded":3,"updated":0,"water":"2026-12-21"}
