@@ -110,3 +110,4 @@
 {"at":"2026-12-21T05:08:19Z","action":"exclude","repo":"SheriocCode/MonetLand","id":1505144145,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-21T05:08:22Z","action":"exclude","repo":"mikankun0414/DamSight","id":1497503612,"reason":"archived","actor":"automation"}
 {"at":"2026-12-21T05:08:22Z","action":"catalog-scan","scanned":209,"queued":0,"excluded":2,"updated":0,"water":"2026-12-21"}
+{"at":"2026-12-21T08:55:36Z","action":"radar-scan","scanned":6,"queued":0,"excluded":0,"skipped":6,"watermark":"2026-12-21"}
