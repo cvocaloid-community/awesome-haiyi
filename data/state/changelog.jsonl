@@ -134,3 +134,8 @@
 {"at":"2026-12-23T05:44:10Z","action":"exclude","repo":"xiangwujx/cangjie-thinking-skills","id":1508135257,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-23T05:44:15Z","action":"catalog-scan","scanned":163,"queued":0,"excluded":2,"updated":0,"water":"2026-12-23"}
 {"at":"2026-12-23T10:00:34Z","action":"radar-scan","scanned":19,"queued":0,"excluded":0,"skipped":16,"watermark":"2026-12-23"}
+{"at":"2026-12-23T13:31:45Z","action":"exclude","repo":"xianyu110/awesome-chatgpt-project","id":601523000,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-23T13:31:51Z","action":"exclude","repo":"Renhuai123/304-video-styles","id":1508043927,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-23T13:32:00Z","action":"exclude","repo":"gggg2456/endfield-comps-17-52f7e","id":1508693846,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T13:32:00Z","action":"exclude","repo":"kikeroga3/HoloSevenS","id":1508600752,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T13:32:00Z","action":"catalog-scan","scanned":207,"queued":0,"excluded":4,"updated":0,"water":"2026-12-23"}
