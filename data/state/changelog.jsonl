@@ -130,3 +130,6 @@
 {"at":"2026-12-23T02:19:42Z","action":"exclude","repo":"kkone1238899/x-viral-video-showcase","id":1413856583,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-23T02:19:45Z","action":"catalog-scan","scanned":67,"queued":0,"excluded":2,"updated":0,"water":"2026-12-23"}
 {"at":"2026-12-23T02:21:33Z","action":"radar-scan","scanned":10,"queued":0,"excluded":0,"skipped":7,"watermark":"2026-12-23"}
+{"at":"2026-12-23T05:44:02Z","action":"exclude","repo":"shanhong2021/HibiMemo","id":1508136657,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T05:44:10Z","action":"exclude","repo":"xiangwujx/cangjie-thinking-skills","id":1508135257,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T05:44:15Z","action":"catalog-scan","scanned":163,"queued":0,"excluded":2,"updated":0,"water":"2026-12-23"}
