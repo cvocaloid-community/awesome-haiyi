@@ -133,3 +133,4 @@
 {"at":"2026-12-23T05:44:02Z","action":"exclude","repo":"shanhong2021/HibiMemo","id":1508136657,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-23T05:44:10Z","action":"exclude","repo":"xiangwujx/cangjie-thinking-skills","id":1508135257,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-23T05:44:15Z","action":"catalog-scan","scanned":163,"queued":0,"excluded":2,"updated":0,"water":"2026-12-23"}
+{"at":"2026-12-23T10:00:34Z","action":"radar-scan","scanned":19,"queued":0,"excluded":0,"skipped":16,"watermark":"2026-12-23"}
