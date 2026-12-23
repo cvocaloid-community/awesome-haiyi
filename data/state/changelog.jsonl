@@ -139,3 +139,4 @@
 {"at":"2026-12-23T13:32:00Z","action":"exclude","repo":"gggg2456/endfield-comps-17-52f7e","id":1508693846,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-23T13:32:00Z","action":"exclude","repo":"kikeroga3/HoloSevenS","id":1508600752,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-23T13:32:00Z","action":"catalog-scan","scanned":207,"queued":0,"excluded":4,"updated":0,"water":"2026-12-23"}
+{"at":"2026-12-23T17:18:15Z","action":"radar-scan","scanned":21,"queued":0,"excluded":0,"skipped":18,"watermark":"2026-12-23"}
