@@ -38,6 +38,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 709856847,
+      "full_name": "cxyfreedom/website-hot-hub",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-24"
+    },
+    {
       "id": 1504261266,
       "full_name": "d9z8/go-out-to-eat",
       "reason": "empty repository",
@@ -354,6 +360,12 @@
       "full_name": "jinliqiuzhi/2027-Sales-Campus",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-18"
+    },
+    {
+      "id": 1505236015,
+      "full_name": "jinliqiuzhi/2027-SOE-Campus",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-24"
     },
     {
       "id": 1499284463,
