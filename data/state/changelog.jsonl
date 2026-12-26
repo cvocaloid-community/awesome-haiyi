@@ -169,3 +169,4 @@
 {"at":"2026-12-26T12:47:44Z","action":"exclude","repo":"JasonCoool-G/wuhan-global-atlas","id":1512487344,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-26T12:47:47Z","action":"exclude","repo":"wshyhlm1/HoloPokeCube","id":1512473054,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-26T12:47:48Z","action":"catalog-scan","scanned":205,"queued":0,"excluded":4,"updated":0,"water":"2026-12-26"}
+{"at":"2026-12-26T16:26:37Z","action":"radar-scan","scanned":34,"queued":0,"excluded":0,"skipped":32,"watermark":"2026-12-26"}
