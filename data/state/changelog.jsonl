@@ -173,3 +173,4 @@
 {"at":"2026-12-26T20:55:26Z","action":"radar-scan","scanned":37,"queued":0,"excluded":0,"skipped":35,"watermark":"2026-12-26"}
 {"at":"2026-12-26T21:38:50Z","action":"exclude","repo":"HerdMoon/hoi4-compendium","id":1513049352,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-26T21:38:50Z","action":"catalog-scan","scanned":207,"queued":0,"excluded":1,"updated":0,"water":"2026-12-26"}
+{"at":"2026-12-27T00:50:23Z","action":"radar-scan","scanned":37,"queued":0,"excluded":0,"skipped":35,"watermark":"2026-12-27"}
