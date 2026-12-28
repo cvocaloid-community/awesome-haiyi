@@ -185,3 +185,4 @@
 {"at":"2026-12-28T05:52:52Z","action":"exclude","repo":"xu-daylight/myweb","id":1514631581,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-28T05:52:52Z","action":"exclude","repo":"tonets/bioinfolabs","id":1514636067,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-28T05:52:52Z","action":"catalog-scan","scanned":208,"queued":0,"excluded":2,"updated":0,"water":"2026-12-28"}
+{"at":"2026-12-28T06:35:48Z","action":"radar-scan","scanned":40,"queued":0,"excluded":0,"skipped":39,"watermark":"2026-12-28"}
