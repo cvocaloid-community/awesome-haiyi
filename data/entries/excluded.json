@@ -518,6 +518,12 @@
       "at": "2026-12-23"
     },
     {
+      "id": 1514636067,
+      "full_name": "tonets/bioinfolabs",
+      "reason": "empty repository",
+      "at": "2026-12-28"
+    },
+    {
       "id": 1069562334,
       "full_name": "tyang816/Awesome-TCM-LLM",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -564,6 +570,12 @@
       "full_name": "xianyu110/awesome-gpt-6-astra",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-21"
+    },
+    {
+      "id": 1514631581,
+      "full_name": "xu-daylight/myweb",
+      "reason": "empty repository",
+      "at": "2026-12-28"
     },
     {
       "id": 1455489419,
