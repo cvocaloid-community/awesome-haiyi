@@ -242,6 +242,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 409048369,
+      "full_name": "haiyong-dev/moyu",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-28"
+    },
+    {
       "id": 163591377,
       "full_name": "hantang/latex-templates",
       "reason": "aggregator: README indexes many unrelated repositories",
