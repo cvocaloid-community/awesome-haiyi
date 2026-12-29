@@ -191,3 +191,6 @@
 {"at":"2026-12-28T17:50:16Z","action":"radar-scan","scanned":27,"queued":0,"excluded":0,"skipped":26,"watermark":"2026-12-28"}
 {"at":"2026-12-29T01:43:27Z","action":"catalog-scan","scanned":212,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
 {"at":"2026-12-29T01:55:20Z","action":"radar-scan","scanned":29,"queued":0,"excluded":0,"skipped":27,"watermark":"2026-12-29"}
+{"at":"2026-12-29T02:21:44Z","action":"exclude","repo":"developerRoger/-","id":1508345449,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T02:21:46Z","action":"exclude","repo":"hongjr03/awesome-stars","id":937657883,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-29T02:21:51Z","action":"catalog-scan","scanned":91,"queued":0,"excluded":2,"updated":0,"water":"2026-12-29"}
