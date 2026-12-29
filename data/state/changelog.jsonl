@@ -195,3 +195,5 @@
 {"at":"2026-12-29T02:22:23Z","action":"exclude","repo":"hongjr03/awesome-stars","id":937657883,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-29T02:22:30Z","action":"catalog-scan","scanned":91,"queued":0,"excluded":2,"updated":0,"water":"2026-12-29"}
 {"at":"2026-12-29T09:37:41Z","action":"radar-scan","scanned":21,"queued":0,"excluded":0,"skipped":20,"watermark":"2026-12-29"}
+{"at":"2026-12-29T14:52:30Z","action":"exclude","repo":"JasonCoool-G/wuhan-global-atlas-v2","id":1512842945,"reason":"archived","actor":"automation"}
+{"at":"2026-12-29T14:52:31Z","action":"catalog-scan","scanned":208,"queued":0,"excluded":1,"updated":0,"water":"2026-12-29"}
